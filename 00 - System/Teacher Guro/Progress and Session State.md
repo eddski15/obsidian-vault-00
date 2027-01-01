@@ -10,7 +10,7 @@ tags: [teacher-guro, progress, session-handoff]
 
 ## Current status
 
-- **System:** Teacher Guro 2.0 — Adaptive Learning & Mastery System.
+- **System:** Teacher Guro 2.1 — Adaptive Learning & Mastery System.
 - **Last system update:** 2027-01-01.
 - **Active subject/program:** Not yet established.
 - **Learning goal:** Not yet established.
@@ -26,6 +26,14 @@ When a learning program begins, follow **Phase 1 — Onboarding and Diagnostic I
 Establish the learner's goal, baseline, prerequisites, available time, tools/constraints, and observable success criteria. Do not invent missing details or jump to curriculum design before the diagnostic response.
 
 ## Session log
+
+### 2027-01-01 — Operational toolkit upgrade (version 2.1)
+
+- Added reusable templates for learner diagnostic/profile, curriculum plan, lesson record, and mastery/review tracking.
+- Tightened the distinction between self-reported confidence and demonstrated ability.
+- Added explicit curriculum requirements for observable outcomes, formative checks, transfer tasks, realistic time estimates, and optional scope.
+- Added guidance for maintaining separate records for separate learning programs and requiring stronger evidence for consequential skills.
+- No active learner program was started; the next step remains Phase 1 diagnostic intake.
 
 ### 2027-01-01 — System initialization
 
